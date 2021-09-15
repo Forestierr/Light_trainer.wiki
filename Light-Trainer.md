@@ -1,5 +1,3 @@
-# Light Trainer
-## Robin Forestier 2020 / 2021
 ### But : 
 
 Le but de mon projet est de réaliser des light pour l’entrainement. 
